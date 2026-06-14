@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy — ZeroTrace Vault</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap');
+
+  :root {
+    --navy:    #080b28;
+    --deep:    #0d1040;
+    --card:    #111436;
+    --border:  #1e2255;
+    --purple:  #6c47ff;
+    --cyan:    #00b8d9;
+    --pink:    #f040c0;
+    --text:    #c8cce8;
+    --muted:   #6b7099;
+    --white:   #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--navy);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* ── Header ── */
+  header {
+    background: var(--deep);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .logo-mark {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.3px;
+  }
+
+  .logo-text span {
+    background: linear-gradient(90deg, var(--cyan), var(--purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    padding: 64px 32px 48px;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .badge {
+    display: inline-block;
+    background: rgba(108,71,255,0.15);
+    border: 1px solid rgba(108,71,255,0.4);
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    margin-bottom: 16px;
+  }
+
+  .hero-sub {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+
+  /* ── Zero statement ── */
+  .zero-strip {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 32px auto;
+    max-width: 600px;
+  }
+
+  .zero-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--white);
+  }
+
+  .zero-pill .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--cyan);
+    flex-shrink: 0;
+  }
+
+  /* ── Content ── */
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 32px 80px;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 48px 0;
+  }
+
+  .section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  h2 .icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: rgba(108,71,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  p { margin-bottom: 14px; color: var(--text); }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+  }
+
+  ul li {
+    padding: 10px 0 10px 24px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    color: var(--text);
+    font-size: 15px;
+  }
+
+  ul li:last-child { border-bottom: none; }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--purple);
+  }
+
+  /* ── Highlight card ── */
+  .highlight {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--cyan);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 24px 0;
+  }
+
+  .highlight p { color: var(--text); font-size: 15px; }
+
+  strong { color: var(--white); font-weight: 600; }
+
+  /* ── Contact ── */
+  .contact-card {
+    background: linear-gradient(135deg, rgba(108,71,255,0.12), rgba(0,184,217,0.08));
+    border: 1px solid rgba(108,71,255,0.3);
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+  }
+
+  .contact-card h2 { justify-content: center; }
+  .contact-card p { color: var(--muted); margin-bottom: 16px; }
+
+  .contact-link {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: opacity 0.2s;
+  }
+
+  .contact-link:hover { opacity: 0.85; }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 32px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  @media (max-width: 600px) {
+    header { padding: 20px; }
+    .hero { padding: 40px 20px 32px; }
+    main { padding: 0 20px 60px; }
+    .zero-strip { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="40" height="40" rx="10" fill="#111436"/>
+    <path d="M20 8 C14 8 10 12 10 17 L10 19 L14 19 L14 17 C14 14 16.5 12 20 12 C23.5 12 26 14 26 17 L26 19 L30 19 L30 17 C30 12 26 8 20 8Z" fill="#00b8d9"/>
+    <rect x="9" y="19" width="22" height="14" rx="3" fill="#6c47ff"/>
+    <circle cx="20" cy="25" r="3" fill="#080b28"/>
+    <rect x="19" y="27" width="2" height="3" rx="1" fill="#080b28"/>
+  </svg>
+  <div class="logo-text">ZeroTrace <span>Vault</span></div>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="badge">Privacy Policy</div>
+  <h1>We collect nothing.<br/>Because nothing is ours to take.</h1>
+  <p class="hero-sub">Last updated: June 2026 &nbsp;·&nbsp; Effective immediately</p>
+
+  <div class="zero-strip">
+    <div class="zero-pill"><span class="dot"></span> Zero data collected</div>
+    <div class="zero-pill"><span class="dot"></span> Zero servers</div>
+    <div class="zero-pill"><span class="dot"></span> Zero tracking</div>
+    <div class="zero-pill"><span class="dot"></span> Zero ads</div>
+  </div>
+</div>
+
+<!-- Main content -->
+<main>
+  <hr class="divider"/>
+
+  <!-- Overview -->
+  <div class="section">
+    <h2><span class="icon">🔒</span> Overview</h2>
+    <p>ZeroTrace Vault is a privacy-first encrypted file vault built on a simple principle: <strong>your files are yours alone</strong>. This app was designed from the ground up to operate entirely on your device, with no communication to any external server operated by us.</p>
+    <p>This privacy policy explains what data ZeroTrace Vault does and does not collect, and how the app works in relation to your personal files.</p>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Data collection -->
+  <div class="section">
+    <h2><span class="icon">📊</span> Data We Collect</h2>
+    <div class="highlight">
+      <p><strong>We collect no personal data whatsoever.</strong> ZeroTrace Vault does not collect, transmit, store, or share any information about you or your files — not to our servers, not to third parties, not anywhere.</p>
+    </div>
+    <p>Specifically, the following data is <strong>never</strong> collected:</p>
+    <ul>
+      <li>Your name, email address, or any account information</li>
+      <li>The files you encrypt or store in the vault</li>
+      <li>Your encryption keys or PIN</li>
+      <li>Device identifiers, IP addresses, or location data</li>
+      <li>Usage statistics, analytics, or crash reports</li>
+      <li>Contacts, call logs, or any other device data</li>
+    </ul>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- How data is stored -->
+  <div class="section">
+    <h2><span class="icon">📱</span> How Your Data Is Stored</h2>
+    <p>All data created by ZeroTrace Vault is stored <strong>exclusively on your device</strong> using the following methods:</p>
+    <ul>
+      <li>Encrypted files are stored in the app's private storage using AES-256-GCM encryption</li>
+      <li>Your identity keypair and PIN hash are stored in the device's local storage</li>
+      <li>No data is synced to any cloud service by this app</li>
+      <li>Encrypted files use the proprietary <strong>.ztc format</strong> — unreadable without your private key</li>
+    </ul>
+    <div class="highlight">
+      <p>If you uninstall ZeroTrace Vault, all app data stored in private storage is permanently deleted by Android. We have no copy of it, and it cannot be recovered.</p>
+    </div>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Internet usage -->
+  <div class="section">
+    <h2><span class="icon">🌐</span> Internet Access</h2>
+    <p>ZeroTrace Vault requests internet permission <strong>only</strong> for its optional peer-to-peer (P2P) vault transfer feature. This uses WebRTC technology with a public signaling server (PeerJS) to establish a direct encrypted connection between two devices.</p>
+    <ul>
+      <li>The P2P connection is encrypted end-to-end using AES-256-GCM</li>
+      <li>File content is never routed through any server — only connection metadata passes through the signaling server</li>
+      <li>The app works fully offline without internet access</li>
+      <li>No data is sent to ZeroTrace servers — we operate none</li>
+    </ul>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Third parties -->
+  <div class="section">
+    <h2><span class="icon">🤝</span> Third-Party Services</h2>
+    <p>ZeroTrace Vault does <strong>not</strong> include:</p>
+    <ul>
+      <li>Advertising SDKs or ad networks</li>
+      <li>Analytics platforms (Firebase, Mixpanel, etc.)</li>
+      <li>Crash reporting services</li>
+      <li>Social media SDKs</li>
+      <li>Any third-party tracking libraries</li>
+    </ul>
+    <p>The only external service optionally used is the <strong>PeerJS signaling server</strong> for P2P file transfer, which only handles WebRTC connection negotiation and does not receive your files or personal data.</p>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Permissions -->
+  <div class="section">
+    <h2><span class="icon">🔑</span> App Permissions Explained</h2>
+    <ul>
+      <li><strong>INTERNET</strong> — Required only for optional P2P vault transfer via WebRTC</li>
+      <li><strong>READ_EXTERNAL_STORAGE</strong> — Allows you to select files from your device to encrypt (Android 12 and below)</li>
+      <li><strong>READ_MEDIA_IMAGES / VIDEO / AUDIO</strong> — Allows file selection on Android 13 and above</li>
+      <li><strong>WRITE_EXTERNAL_STORAGE</strong> — Allows saving decrypted files to your Downloads folder (Android 9 and below)</li>
+    </ul>
+    <p>No permission is used to collect or transmit your data. All permissions serve only the file encryption and decryption features you directly control.</p>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Children -->
+  <div class="section">
+    <h2><span class="icon">👶</span> Children's Privacy</h2>
+    <p>ZeroTrace Vault does not knowingly collect any information from anyone, including children under the age of 13. Since we collect no data at all, this app is inherently compliant with children's privacy laws including COPPA.</p>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Changes -->
+  <div class="section">
+    <h2><span class="icon">📋</span> Changes to This Policy</h2>
+    <p>If this privacy policy changes, the updated version will be published at this URL with a new effective date. Since we collect no data, any future changes are unlikely to affect how your information is handled — there is none to handle.</p>
+  </div>
+
+  <hr class="divider"/>
+
+  <!-- Contact -->
+  <div class="section contact-card">
+    <h2><span class="icon">✉️</span> Contact</h2>
+    <p>Questions about this privacy policy? Reach out directly.</p>
+    <a href="mailto:https://github.com/mskhairi0412-code/ZeroTrace-Vault" class="contact-link">https://github.com/mskhairi0412-code/ZeroTrace-Vault</a>
+  </div>
+</main>
+
+<footer>
+  &copy; 2026 ZeroTrace. Built with privacy as the default, not a feature.
+</footer>
+
+</body>
+</html>
